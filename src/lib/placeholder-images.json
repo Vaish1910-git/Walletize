@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A beautiful shot of snowy mountains.",
+      "imageUrl": "https://www.hellobright.com/wp-content/uploads/2024/05/iStock-1322917455-1-1024x633.jpg",
+      "imageHint": "snowy mountains"
+    }
+  ]
+}
